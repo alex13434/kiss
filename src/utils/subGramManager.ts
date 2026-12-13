@@ -29,7 +29,7 @@ export const getSubGramTasks = async (ctx: MyContext) => {
   };
   try {
     const { data } = await axios.post(
-      'https://api.subgram.ru/request-op',
+      'https://api.subgram.org/request-op',
       reqData,
       {
         headers: {
@@ -52,7 +52,7 @@ export const checkSubGramSubscribes = async (
     links: links,
   };
   const { data } = await axios.post(
-    'https://api.subgram.ru/get-user-subscriptions',
+    'https://api.subgram.org/get-user-subscriptions',
     reqData,
     {
       headers: {
